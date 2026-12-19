@@ -8,3 +8,6 @@ dist/
 *.exe
 *.msi
 *.csv.bak
+
+*.zip
+export.csv
