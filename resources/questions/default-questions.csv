@@ -1,0 +1,221 @@
+type,category,prompt,optionA,optionB,optionC,optionD,correct,difficulty,explanation
+MCQ,General Knowledge,                Which is the largest planet in our solar system?,Earth,Jupiter,Saturn,Neptune,B,Easy,Jupiter is the largest planet by both mass and diameter.
+MCQ,General Knowledge,                How many sides does a hexagon have?,Five,Six,Seven,Eight,B,Easy,A hexagon is a polygon with six sides.
+MCQ,General Knowledge,                What is the capital city of Japan?,Seoul,Beijing,Tokyo,Bangkok,C,Easy,Tokyo is Japan's capital and largest metropolitan area.
+MCQ,General Knowledge,                Which ocean is the largest?,Atlantic Ocean,Indian Ocean,Arctic Ocean,Pacific Ocean,D,Easy,The Pacific Ocean is the largest and deepest ocean.
+MCQ,General Knowledge,                How many colors are traditionally named in a rainbow?,Five,Six,Seven,Eight,C,Easy,The traditional list divides a rainbow into seven visible color bands.
+MCQ,General Knowledge,                What is the currency of the United Kingdom?,Euro,Pound sterling,Dollar,Franc,B,Easy,The pound sterling is the United Kingdom's currency.
+MCQ,General Knowledge,                Which animal is the largest living mammal?,African elephant,Blue whale,Giraffe,Hippopotamus,B,Easy,The blue whale is the largest animal known to have lived.
+MCQ,General Knowledge,                Which language is primarily spoken in Brazil?,Spanish,Portuguese,French,Italian,B,Easy,Brazil's official language is Portuguese.
+MCQ,General Knowledge,                How many days are in a leap year?,364,365,366,367,C,Easy,"A leap year has one extra day in February, making 366 days."
+MCQ,General Knowledge,                Which instrument measures temperature?,Barometer,Thermometer,Hygrometer,Compass,B,Easy,A thermometer measures temperature.
+MCQ,General Knowledge,                What is the largest land animal?,Rhinoceros,Giraffe,African elephant,Polar bear,C,Easy,The African elephant is the largest living land animal.
+MCQ,General Knowledge,                Which planet is known as the Red Planet?,Venus,Mars,Mercury,Saturn,B,Easy,Iron-rich dust gives Mars its reddish appearance.
+MCQ,General Knowledge,                How many players from one team are on a soccer field during regular play?,Nine,Ten,Eleven,Twelve,C,Easy,"A soccer team fields eleven players, including the goalkeeper."
+MCQ,General Knowledge,                Which bird is commonly associated with delivering babies in folklore?,Swan,Stork,Eagle,Heron,B,Easy,European folklore traditionally associates the stork with babies.
+MCQ,General Knowledge,                What is the main ingredient in traditional guacamole?,Cucumber,Avocado,Pea,Zucchini,B,Easy,Mashed avocado forms the base of guacamole.
+MCQ,General Knowledge,                Which metal is liquid at typical room temperature?,Iron,Aluminium,Mercury,Copper,C,Medium,Mercury is a metal that remains liquid at ordinary room temperature.
+MCQ,General Knowledge,                How many months have 31 days?,Five,Six,Seven,Eight,C,Easy,"January, March, May, July, August, October, and December have 31 days."
+MCQ,General Knowledge,                Which country is famous for the ancient pyramids at Giza?,Mexico,Egypt,Greece,India,B,Easy,The Giza pyramid complex is in Egypt.
+MCQ,General Knowledge,                What is the name for a shape with eight sides?,Hexagon,Heptagon,Octagon,Nonagon,C,Easy,An octagon has eight sides.
+MCQ,General Knowledge,                Which sport uses a racket and a shuttlecock?,Squash,Badminton,Table tennis,Lacrosse,B,Easy,Badminton is played with rackets and a shuttlecock.
+MCQ,Mathematics,                What is 7 + 8?,13,14,15,16,C,Easy,Adding seven and eight gives fifteen.
+MCQ,Mathematics,                What is 9 x 6?,42,48,54,56,C,Easy,Nine multiplied by six equals fifty-four.
+MCQ,Mathematics,                What is 144 divided by 12?,10,11,12,13,C,Easy,Twelve times twelve is 144.
+MCQ,Mathematics,                What is the perimeter of a square with side length 5 cm?,10 cm,15 cm,20 cm,25 cm,C,Easy,"A square has four equal sides, so its perimeter is 4 x 5 = 20 cm."
+MCQ,Mathematics,                What is 25 percent of 80?,15,20,25,30,B,Easy,One quarter of 80 is 20.
+MCQ,Mathematics,                Which fraction is equivalent to 1/2?,2/3,3/6,4/6,5/8,B,Easy,Three divided by six simplifies to one half.
+MCQ,Mathematics,                What is the area of a rectangle 7 cm long and 3 cm wide?,10 cm2,20 cm2,21 cm2,24 cm2,C,Easy,Rectangle area is length times width: 7 x 3 = 21 cm2.
+MCQ,Mathematics,                Solve: x + 9 = 14. What is x?,3,4,5,6,C,Easy,Subtracting nine from both sides gives x = 5.
+MCQ,Mathematics,                What is the next prime number after 7?,8,9,10,11,D,Medium,Eleven has no positive divisors other than one and itself.
+MCQ,Mathematics,                How many degrees are in a right angle?,45,90,120,180,B,Easy,A right angle measures 90 degrees.
+MCQ,Mathematics,                What is 3 squared?,6,8,9,12,C,Easy,"Three squared means 3 multiplied by 3, which is 9."
+MCQ,Mathematics,"                What is the mean of 2, 4, and 9?",4,5,6,15,B,Medium,"The sum is 15, and 15 divided by 3 is 5."
+MCQ,Mathematics,                Convert 0.75 to a fraction in simplest form.,1/4,1/2,3/4,4/5,C,Medium,"0.75 is 75/100, which reduces to 3/4."
+MCQ,Mathematics,                What is 1000 minus 375?,525,575,625,675,C,Easy,Subtracting 375 from 1000 gives 625.
+MCQ,Mathematics,"                If a triangle has angles 60 and 70 degrees, what is the third angle?",40,50,60,70,B,Medium,"Triangle angles total 180 degrees, so the third angle is 50."
+MCQ,Mathematics,                What is the value of 2 x (5 + 3)?,13,16,18,21,B,Easy,Evaluate the parentheses first: 2 x 8 = 16.
+MCQ,Mathematics,                What is the least common multiple of 4 and 6?,8,10,12,24,C,Medium,Twelve is the smallest positive number divisible by both four and six.
+MCQ,Mathematics,                A book costs $12 and is discounted by $3. What is its sale price?,$8,$9,$10,$15,B,Easy,Subtract the $3 discount from $12 to get $9.
+MCQ,Mathematics,                What is the value of 5 cubed?,25,75,100,125,D,Medium,Five cubed is 5 x 5 x 5 = 125.
+MCQ,Mathematics,                Which number is irrational?,0.5,3/4,Square root of 2,-3,C,Hard,The square root of 2 cannot be expressed as a ratio of integers.
+MCQ,English,                Which word is a noun?,Quickly,Happiness,Blue,Run,B,Easy,Happiness names a feeling and is an abstract noun.
+MCQ,English,                Choose the correct plural of child.,Childs,Childes,Children,Childrens,C,Easy,Children is the irregular plural form of child.
+MCQ,English,                Which sentence is correctly punctuated?,Where are you.,Where are you?,Where are you!,"Where, are you",B,Easy,A direct question ends with a question mark.
+MCQ,English,                What is the past tense of go?,Goed,Gone,Went,Going,C,Easy,Went is the simple past tense of go.
+MCQ,English,"                Which word is an adjective in ""The bright sun rose""?",The,Bright,Sun,Rose,B,Easy,"Bright describes the noun sun, so it is an adjective."
+MCQ,English,                Choose a synonym for begin.,Finish,Start,Forget,Pause,B,Easy,Start means the same as begin.
+MCQ,English,                Choose an antonym for ancient.,Old,Historic,Modern,Early,C,Easy,Modern is the opposite of ancient.
+MCQ,English,                Which word is spelled correctly?,Necessary,Neccessary,Necesary,Necessery,A,Easy,Necessary is spelled with one c and two s letters.
+MCQ,English,                Which is a complete sentence?,Because it was raining.,The small red kite.,Birds fly south in winter.,After the long walk.,C,Easy,The third option has a subject and a complete predicate.
+MCQ,English,                What is the plural of mouse when referring to the animal?,Mouses,Mouse,Mice,Meese,C,Easy,Mice is the irregular plural of the animal mouse.
+MCQ,English,"                Which pronoun can replace ""Maria and I""?",We,They,She,Us,A,Easy,Maria and I refers to the first-person plural pronoun we.
+MCQ,English,"                In ""He ran quickly,"" what part of speech is quickly?",Noun,Verb,Adjective,Adverb,D,Easy,"Quickly describes how he ran, so it is an adverb."
+MCQ,English,"                Choose the correct word: ""___ going to the library.""",Their,There,They're,Theirs,C,Medium,They're is the contraction of they are.
+MCQ,English,                Which sentence uses its correctly?,The dog wagged it's tail.,The dog wagged its tail.,Its a sunny day.,The dog wagged its' tail.,B,Medium,Its is the possessive form; it's means it is.
+MCQ,English,                What is the comparative form of good?,Gooder,More good,Best,Better,D,Easy,Better is the comparative form of good.
+MCQ,English,                Which word is a conjunction?,Although,Green,Silently,Table,A,Medium,Although joins clauses and introduces a contrast.
+MCQ,English,"                What does the prefix ""un-"" usually mean?",Again,Not,Before,Under,B,Easy,The prefix un- often makes a word mean not or the opposite.
+MCQ,English,                Which is the correct possessive form for one teacher?,Teachers desk,Teacher's desk,Teachers' desk,Teacher desk's,B,Medium,An apostrophe and s mark possession by one teacher.
+MCQ,English,"                What is the subject in ""The little puppy chased the ball""?",Little,Puppy,Chased,Ball,B,Easy,The puppy is the subject performing the action.
+MCQ,English,"                Choose the correct article: ""She ate ___ apple.""",a,an,thee,no article,B,Easy,An is used before the vowel sound at the start of apple.
+MCQ,Science,                What is the chemical symbol for water?,CO2,O2,H2O,NaCl,C,Easy,A water molecule contains two hydrogen atoms and one oxygen atom.
+MCQ,Science,                Which part of a plant typically absorbs water?,Flower,Leaves,Stem,Roots,D,Easy,Roots take up water and minerals from the soil.
+MCQ,Science,                Which planet is closest to the Sun?,Venus,Mercury,Earth,Mars,B,Easy,Mercury is the innermost planet in the solar system.
+MCQ,Science,                What gas do humans need to breathe for cellular respiration?,Nitrogen,Oxygen,Helium,Carbon dioxide,B,Easy,Cells use oxygen to release energy from food.
+MCQ,Science,                What force pulls objects toward Earth?,Friction,Magnetism,Gravity,Tension,C,Easy,Earth's gravity attracts objects toward its center.
+MCQ,Science,                Which state of matter has a fixed volume but no fixed shape?,Solid,Liquid,Gas,Plasma,B,Easy,A liquid keeps its volume but takes the shape of its container.
+MCQ,Science,                What is the center of an atom called?,Electron cloud,Nucleus,Molecule,Cell,B,Easy,The nucleus contains protons and neutrons.
+MCQ,Science,                Which organ pumps blood around the human body?,Lungs,Brain,Heart,Liver,C,Easy,The heart circulates blood through the body's vessels.
+MCQ,Science,                What do plants take in from the air during photosynthesis?,Oxygen,Carbon dioxide,Hydrogen,Nitrogen,B,Easy,Plants use carbon dioxide and water to make sugars in photosynthesis.
+MCQ,Science,                At what temperature does pure water freeze at standard pressure?,0 C,10 C,32 C,100 C,A,Easy,Pure water freezes at 0 degrees Celsius at standard pressure.
+MCQ,Science,                Which is a renewable energy source?,Coal,Natural gas,Solar power,Diesel,C,Easy,Sunlight is naturally replenished and can generate solar energy.
+MCQ,Science,                Which simple machine is a ramp?,Lever,Pulley,Inclined plane,Wheel and axle,C,Easy,A ramp is an inclined plane that reduces the force needed to raise an object.
+MCQ,Science,                Which blood cells help defend the body against infection?,Red blood cells,White blood cells,Platelets,Plasma cells only,B,Medium,White blood cells are key components of the immune system.
+MCQ,Science,                What is the chemical symbol for oxygen?,Ox,O,Og,O2,B,Easy,O is the chemical symbol for the element oxygen.
+MCQ,Science,                Which layer of Earth is the outermost solid layer?,Inner core,Outer core,Mantle,Crust,D,Easy,"The crust is Earth's thin, outermost solid layer."
+MCQ,Science,                Sound travels fastest through which state of matter?,Vacuum,Gas,Liquid,Solid,D,Medium,"Particles are closely packed in solids, allowing sound vibrations to travel quickly."
+MCQ,Science,                What is the main function of red blood cells?,Fight infection,Carry oxygen,Digest food,Produce hormones,B,Medium,Hemoglobin in red blood cells binds and transports oxygen.
+MCQ,Science,                Which process changes liquid water into water vapor?,Condensation,Freezing,Evaporation,Melting,C,Easy,Evaporation changes a liquid into a gas at its surface.
+MCQ,Science,                What is the smallest unit of life?,Atom,Tissue,Cell,Organ,C,Easy,A cell is the smallest structure that can perform the basic functions of life.
+MCQ,Science,                Which vitamin can the skin produce with sunlight exposure?,Vitamin A,Vitamin B12,Vitamin C,Vitamin D,D,Medium,Sunlight helps the skin synthesize vitamin D.
+MCQ,Computer Basics,                What does CPU stand for?,Central Processing Unit,Computer Personal Utility,Core Program User,Central Print Unit,A,Easy,"CPU stands for Central Processing Unit, the main processor of a computer."
+MCQ,Computer Basics,                Which device is primarily used to move a pointer on a desktop screen?,Scanner,Mouse,Speaker,Printer,B,Easy,A mouse moves and controls the on-screen pointer.
+MCQ,Computer Basics,                Which of these is an operating system?,Windows,HTML,USB,Wi-Fi,A,Easy,Windows is an operating system that manages computer hardware and software.
+MCQ,Computer Basics,                What does RAM primarily provide?,Long-term file storage,Temporary working memory,Printed output,Internet access,B,Easy,RAM temporarily stores data and instructions currently in use.
+MCQ,Computer Basics,                Which device produces a paper copy of a document?,Monitor,Router,Printer,Microphone,C,Easy,A printer produces a physical paper output.
+MCQ,Computer Basics,                What is a keyboard mainly used for?,Entering text and commands,Displaying images,Storing backups,Connecting to Wi-Fi,A,Easy,A keyboard lets users enter text and command input.
+MCQ,Computer Basics,                Which file extension commonly identifies a plain text file?,.txt,.jpg,.mp3,.exe,A,Easy,The .txt extension is commonly used for plain text documents.
+MCQ,Computer Basics,                What does USB commonly allow you to do?,Connect peripherals and transfer data,Cool a processor,Increase screen brightness,Create a password,A,Easy,USB is a standard interface for connecting devices and transferring data.
+MCQ,Computer Basics,                Which is an example of a web browser?,Firefox,Excel,Paint,Notepad,A,Easy,Firefox is software used to access and browse websites.
+MCQ,Computer Basics,                What does a computer monitor do?,Displays visual output,Records sound,Scans paper,Stores electricity,A,Easy,A monitor presents visual information from a computer.
+MCQ,Computer Basics,                Which component is commonly used for long-term file storage?,RAM,SSD,CPU cache,Register,B,Easy,An SSD stores files even when the computer is turned off.
+MCQ,Computer Basics,                What is the main purpose of a computer network?,Connect devices to share data and resources,Increase keyboard size,Replace all software,Convert text to sound,A,Easy,Networks connect computers so they can exchange information and share resources.
+MCQ,Computer Basics,                What does a strong password usually include?,Only a first name,A mix of characters and sufficient length,A common dictionary word,The word password,B,Easy,"Long, unique passwords with varied characters are harder to guess."
+MCQ,Computer Basics,                Which key commonly deletes the character to the left of the cursor?,Shift,Backspace,Escape,Tab,B,Easy,Backspace removes the character immediately before the cursor.
+MCQ,Computer Basics,                What is a folder used for?,Organizing files,Charging a laptop,Increasing internet speed,Editing a processor,A,Easy,Folders group files to make them easier to organize.
+MCQ,Computer Basics,                What does Wi-Fi provide?,Wireless network connectivity,Extra disk space,A type of printer ink,A computer language,A,Easy,Wi-Fi connects devices to a network wirelessly.
+MCQ,Computer Basics,                Which device converts a paper image into a digital file?,Scanner,Speaker,Projector,Joystick,A,Easy,A scanner captures a paper document as digital data.
+MCQ,Computer Basics,                What should you do with an unexpected email attachment from an unknown sender?,Open it immediately,Forward it to everyone,Avoid opening it and verify the sender,Disable the screen,C,Medium,"Unknown attachments may be malicious, so verify them before opening."
+MCQ,Computer Basics,                Which unit is commonly used to measure file size?,Kilobyte,Volt,Hertz,Watt,A,Easy,A kilobyte is a unit used to describe digital data size.
+MCQ,Computer Basics,                What does the Recycle Bin usually hold?,Temporarily deleted files,Newly installed programs,Internet passwords,Printer settings,A,Easy,Deleted files are often kept in the Recycle Bin until permanently removed.
+MCQ,History,                Which ancient civilization built the pyramids at Giza?,Romans,Ancient Egyptians,Persians,Vikings,B,Easy,The ancient Egyptians built the Giza pyramids as royal tombs.
+MCQ,History,                In which year did World War II end?,1943,1944,1945,1946,C,Easy,World War II ended in 1945.
+MCQ,History,                Who was the first person to walk on the Moon?,Yuri Gagarin,Neil Armstrong,Buzz Aldrin,John Glenn,B,Easy,Neil Armstrong stepped onto the Moon during Apollo 11 in 1969.
+MCQ,History,"                Which wall fell in 1989, becoming a symbol of German reunification?",Hadrian's Wall,Great Wall of China,Berlin Wall,Western Wall,C,Easy,The Berlin Wall opened in 1989 and was later dismantled.
+MCQ,History,                The ancient Olympic Games began in which country?,Italy,Greece,Egypt,Turkey,B,Easy,The ancient Olympic Games originated at Olympia in Greece.
+MCQ,History,                Which ship carried the Pilgrims to North America in 1620?,Santa Maria,Mayflower,Endeavour,Beagle,B,Easy,The Mayflower carried English Pilgrims to Plymouth in 1620.
+MCQ,History,                Who was the first president of the United States?,Thomas Jefferson,Abraham Lincoln,George Washington,John Adams,C,Easy,George Washington served as the first U.S. president.
+MCQ,History,                Which empire was ruled from Rome?,Mongol Empire,Roman Empire,Mali Empire,Inca Empire,B,Easy,Rome was the capital and governing center of the Roman Empire.
+MCQ,History,                In which year did the French Revolution begin?,1776,1789,1812,1848,B,Medium,The French Revolution began in 1789.
+MCQ,History,                Which civilization developed a writing system called cuneiform?,Sumerians,Aztecs,Incas,Phoenicians,A,Medium,Sumerians in Mesopotamia developed early cuneiform writing.
+MCQ,History,                Who is traditionally credited with inventing the movable-type printing press in Europe?,Galileo Galilei,Johannes Gutenberg,Isaac Newton,Leonardo da Vinci,B,Medium,Johannes Gutenberg developed a movable-type printing system in Europe.
+MCQ,History,                The Renaissance began in which European country?,France,Italy,England,Norway,B,Easy,The Renaissance began in Italian city-states before spreading across Europe.
+MCQ,History,                Which ancient trade route connected China with regions westward?,Silk Road,Spice Canal,Amber Highway,Royal Road only,A,Easy,The Silk Road was a network of routes linking China and western regions.
+MCQ,History,                Who was the Egyptian queen associated with Julius Caesar and Mark Antony?,Nefertiti,Hatshepsut,Cleopatra VII,Arsinoe II,C,Medium,Cleopatra VII ruled Egypt and was allied with both Roman leaders.
+MCQ,History,                Which document signed in 1215 limited the power of the English king?,Bill of Rights,Magna Carta,Declaration of Independence,Treaty of Versailles,B,Medium,Magna Carta placed limits on King John's authority.
+MCQ,History,                What was the name of the first artificial satellite launched into orbit?,Explorer 1,Sputnik 1,Vostok 1,Luna 2,B,Medium,The Soviet Union launched Sputnik 1 in 1957.
+MCQ,History,                Which civilization built Machu Picchu?,Maya,Aztec,Inca,Olmec,C,Easy,Machu Picchu was built by the Inca in the Andes.
+MCQ,History,                Which war was fought between the northern and southern states of the United States from 1861 to 1865?,War of 1812,American Civil War,Revolutionary War,Spanish-American War,B,Easy,The American Civil War lasted from 1861 to 1865.
+MCQ,History,                Who was the first woman to win a Nobel Prize?,Ada Lovelace,Marie Curie,Rosa Parks,Jane Addams,B,Medium,Marie Curie received the Nobel Prize in Physics in 1903.
+MCQ,History,                Which ancient Greek city-state is often associated with the origins of democracy?,Sparta,Athens,Corinth,Thebes,B,Easy,Athens developed an early form of citizen democracy.
+MCQ,Geography,                What is the capital of France?,Madrid,Paris,Rome,Lisbon,B,Easy,Paris is the capital city of France.
+MCQ,Geography,                Which is the longest river in South America?,Amazon River,Orinoco River,Parana River,Sao Francisco River,A,Easy,The Amazon is South America's largest river system and longest river.
+MCQ,Geography,                On which continent is the Sahara Desert?,Asia,Africa,Australia,South America,B,Easy,The Sahara Desert is in northern Africa.
+MCQ,Geography,                What is the capital of Canada?,Toronto,Vancouver,Ottawa,Montreal,C,Easy,Ottawa is Canada's capital city.
+MCQ,Geography,                Mount Everest is part of which mountain range?,Andes,Alps,Himalayas,Rockies,C,Easy,Mount Everest is in the Himalayas on the Nepal-China border.
+MCQ,Geography,                Which country has the largest land area?,Canada,China,Russia,United States,C,Easy,Russia is the world's largest country by land area.
+MCQ,Geography,                Which imaginary line divides Earth into Northern and Southern Hemispheres?,Prime Meridian,Equator,Tropic of Cancer,Arctic Circle,B,Easy,The Equator divides Earth into Northern and Southern Hemispheres.
+MCQ,Geography,                What is the capital of Australia?,Sydney,Melbourne,Canberra,Perth,C,Easy,Canberra is Australia's capital city.
+MCQ,Geography,                Which sea lies between Europe and Africa?,Caribbean Sea,Mediterranean Sea,Bering Sea,Coral Sea,B,Easy,The Mediterranean Sea separates southern Europe from northern Africa.
+MCQ,Geography,                Which is the smallest continent by land area?,Europe,Antarctica,Australia,South America,C,Easy,Australia is the smallest continent by land area.
+MCQ,Geography,                What is the capital of Kenya?,Lagos,Nairobi,Kampala,Addis Ababa,B,Easy,Nairobi is the capital and largest city of Kenya.
+MCQ,Geography,                Which U.S. state is made up of islands in the Pacific Ocean?,Alaska,Hawaii,Florida,Maine,B,Easy,Hawaii is an island state in the central Pacific.
+MCQ,Geography,                The Andes Mountains are primarily located on which continent?,Africa,Europe,South America,Asia,C,Easy,The Andes run along the western side of South America.
+MCQ,Geography,                Which country is shaped like a long boot on many maps?,Greece,Italy,Portugal,Croatia,B,Easy,The Italian Peninsula is commonly described as boot-shaped.
+MCQ,Geography,                What is the capital of Egypt?,Cairo,Alexandria,Giza,Luxor,A,Easy,Cairo is Egypt's capital and largest city.
+MCQ,Geography,                Which direction is opposite east on a compass?,North,South,West,Northeast,C,Easy,West is directly opposite east.
+MCQ,Geography,                Which river flows through London?,Severn,Thames,Clyde,Trent,B,Easy,The River Thames flows through London.
+MCQ,Geography,                What is the world's largest hot desert?,Gobi Desert,Sahara Desert,Kalahari Desert,Arabian Desert,B,Easy,The Sahara is the largest hot desert on Earth.
+MCQ,Geography,                Which ocean borders the east coast of the United States?,Pacific Ocean,Atlantic Ocean,Indian Ocean,Arctic Ocean,B,Easy,The Atlantic Ocean lies off the eastern coast of the United States.
+MCQ,Geography,                Which country contains the city of Barcelona?,Portugal,Spain,France,Italy,B,Easy,Barcelona is a major city in northeastern Spain.
+MCQ,Reasoning,"                What number comes next: 2, 4, 6, 8, __?",9,10,11,12,B,Easy,The sequence increases by two each time.
+MCQ,Reasoning,"                Which item does not belong: apple, pear, carrot, peach?",Apple,Pear,Carrot,Peach,C,Easy,"Carrot is a vegetable, while the others are fruits."
+MCQ,Reasoning,"                If all Bloops are Razzies and all Razzies are Lazzies, are all Bloops Lazzies?",Yes,No,Only some,Cannot be determined,A,Medium,The two statements make Bloops a subset of Razzies and Lazzies.
+MCQ,Reasoning,"                What letter comes next: A, C, E, G, __?",H,I,J,K,B,Easy,"The sequence skips one letter each time: A, C, E, G, I."
+MCQ,Reasoning,"                If today is Monday, what day will it be in three days?",Tuesday,Wednesday,Thursday,Friday,C,Easy,Three days after Monday is Thursday.
+MCQ,Reasoning,"                Find the missing number: 5, 10, 20, 40, __?",45,60,80,100,C,Easy,Each number is multiplied by two.
+MCQ,Reasoning,                Which word can be made from the letters in LISTEN?,Silent,Little,Stone,Lines,A,Medium,Silent uses exactly the letters in LISTEN.
+MCQ,Reasoning,"                A is taller than B, and B is taller than C. Who is the shortest?",A,B,C,Cannot tell,C,Easy,"Since A is taller than B and B taller than C, C is shortest."
+MCQ,Reasoning,"                If 3 pens cost $6, what do 5 pens cost at the same rate?",$8,$9,$10,$12,C,Easy,"Each pen costs $2, so five cost $10."
+MCQ,Reasoning,"                Which number is different: 4, 9, 16, 20, 25?",4,9,20,25,C,Medium,All the others are perfect squares; 20 is not.
+MCQ,Reasoning,"                What comes next: Z, X, V, T, __?",R,S,Q,P,A,Medium,The sequence moves backward by two letters each time.
+MCQ,Reasoning,"                If every square is a rectangle, which statement must be true?",Every rectangle is a square,Some squares are not rectangles,Every square is a rectangle,No rectangle has four sides,C,Easy,This is exactly the given relationship.
+MCQ,Reasoning,                How many times does the digit 1 appear when counting from 1 to 12?,3,4,5,6,C,Medium,"The digit appears in 1, 10, 11 twice, and 12: five times."
+MCQ,Reasoning,"                If you face north and turn right, which direction are you facing?",West,East,South,Northwest,B,Easy,A right turn from north points east.
+MCQ,Reasoning,"                Find the next number: 1, 4, 9, 16, __?",20,24,25,36,C,Medium,These are consecutive square numbers: 1 squared through 5 squared.
+MCQ,Reasoning,                Which pair has the same relationship as bird:nest?,Bee:hive,Fish:sky,Dog:feather,Tree:river,A,Easy,"A nest is a bird's home, just as a hive is a bee's home."
+MCQ,Reasoning,                Sam is older than Lee but younger than Pat. Who is oldest?,Sam,Lee,Pat,Cannot tell,C,Easy,"Pat is older than Sam, who is older than Lee."
+MCQ,Reasoning,                A clock shows 3:00. What is the smaller angle between its hands?,45 degrees,60 degrees,90 degrees,180 degrees,C,Medium,"At 3:00 the hands point to 3 and 12, forming a right angle."
+MCQ,Reasoning,"                If 12 is divided equally among 3 people, how many does each receive?",3,4,6,9,B,Easy,Twelve divided by three equals four.
+MCQ,Reasoning,                Which shape has no corners?,Triangle,Rectangle,Circle,Pentagon,C,Easy,A circle has a continuous curved edge and no corners.
+MCQ,Current Affairs,                Which city hosted the 2024 Summer Olympic Games?,Tokyo,Paris,Los Angeles,Rome,B,Easy,Paris hosted the 2024 Summer Olympics.
+MCQ,Current Affairs,                Which Indian mission made a soft landing near the Moon's south polar region in 2023?,Chandrayaan-1,Chandrayaan-2,Chandrayaan-3,Mangalyaan,C,Easy,Chandrayaan-3 landed on the Moon in August 2023.
+MCQ,Current Affairs,"                Which country hosted the 2023 United Nations Climate Change Conference, COP28?",Egypt,United Arab Emirates,Brazil,Japan,B,Medium,COP28 was held in Dubai in the United Arab Emirates.
+MCQ,Current Affairs,                Which country won the 2022 FIFA World Cup?,France,Argentina,Brazil,Croatia,B,Easy,Argentina won the 2022 FIFA World Cup final.
+MCQ,Current Affairs,                What was the name of NASA's mission that returned asteroid samples to Earth in 2023?,OSIRIS-REx,Juno,New Horizons,Parker Solar Probe,A,Medium,OSIRIS-REx delivered samples from asteroid Bennu in September 2023.
+MCQ,Current Affairs,                Which country became the first to land a spacecraft near the Moon's south pole in 2023?,India,Japan,United States,China,A,Medium,India achieved the first successful landing near the lunar south pole with Chandrayaan-3.
+MCQ,Current Affairs,                The 2024 total solar eclipse crossed parts of which continent?,Europe,North America,Africa,Australia,B,Easy,"The April 2024 total eclipse crossed Mexico, the United States, and Canada."
+MCQ,Current Affairs,                Which city hosted the 2024 United Nations climate conference COP29?,Baku,Nairobi,Madrid,Seoul,A,Medium,"COP29 took place in Baku, Azerbaijan."
+MCQ,Current Affairs,                Which organization publishes the annual World Happiness Report with partner institutions?,World Health Organization,United Nations Sustainable Development Solutions Network,World Trade Organization,International Olympic Committee,B,Medium,The UN Sustainable Development Solutions Network is associated with the report.
+MCQ,Current Affairs,                Which country hosted the 2023 Cricket World Cup?,Australia,India,England,South Africa,B,Easy,India hosted the 2023 Men's Cricket World Cup.
+MCQ,Current Affairs,                Which city hosted the 2022 Commonwealth Games?,Birmingham,Glasgow,Melbourne,Delhi,A,Easy,"The 2022 Commonwealth Games were held in Birmingham, England."
+MCQ,Current Affairs,                Which country joined the European Union in 2013?,Serbia,Croatia,Norway,Switzerland,B,Medium,Croatia became the EU's 28th member in July 2013.
+MCQ,Current Affairs,                What is the name of the global goals adopted by the United Nations for 2030?,Millennium Targets,Sustainable Development Goals,Global Trade Goals,Earth Charter Goals,B,Easy,The 17 Sustainable Development Goals guide the UN's 2030 Agenda.
+MCQ,Current Affairs,                Which country hosted the 2023 G20 Leaders' Summit?,Indonesia,India,Brazil,Italy,B,Easy,India hosted the G20 Leaders' Summit in New Delhi in 2023.
+MCQ,Current Affairs,                Which country won the 2023 Women's FIFA World Cup?,England,Spain,Sweden,United States,B,Easy,Spain won the 2023 FIFA Women's World Cup.
+MCQ,Current Affairs,                Which company developed the reusable Falcon 9 launch vehicle?,Blue Origin,SpaceX,Boeing,Airbus,B,Medium,SpaceX developed the Falcon 9 and regularly reuses its first stage.
+MCQ,Current Affairs,"                In 2024, which country was the first to approve a CRISPR-based treatment for sickle cell disease?",United Kingdom,Canada,Japan,Australia,A,Hard,"The United Kingdom approved Casgevy in November 2023, before the United States."
+MCQ,Current Affairs,                Which country hosted the 2024 Summer Paralympic Games?,France,Japan,China,Brazil,A,Easy,"Paris, France hosted the 2024 Summer Paralympic Games."
+MCQ,Current Affairs,                What was the name of India's first solar observatory mission launched in 2023?,Aditya-L1,Surya-1,Bhaskara-L2,Aryabhata-S,A,Medium,Aditya-L1 is India's solar observatory mission.
+MCQ,Current Affairs,                Which city hosted the 2023 Asian Games?,Tokyo,Hangzhou,Bangkok,Jakarta,B,Easy,"The 2022 Asian Games, held in 2023, took place in Hangzhou, China."
+MCQ,Basic Programming,                What is a variable commonly used for in a program?,Storing a value that can be used or changed,Printing a computer case,Cleaning the keyboard,Connecting to a monitor,A,Easy,A variable names a storage location for a value.
+MCQ,Basic Programming,                Which structure repeats a block of instructions?,Loop,Comment,Import,Constant,A,Easy,A loop runs a block repeatedly while its condition or iteration allows.
+MCQ,Basic Programming,                What does an if statement do?,Chooses whether code runs based on a condition,Always repeats code forever,Deletes a file,Declares a monitor,A,Easy,An if statement conditionally runs code when its condition is true.
+MCQ,Basic Programming,                What is a function?,A named reusable block of code,A type of computer cable,A storage device,A screen setting,A,Easy,Functions package reusable instructions and can accept input.
+MCQ,Basic Programming,"                In many languages, what does the operator == test?",Assignment,Equality,Addition,Negation,B,Easy,The double-equals operator commonly compares two values for equality.
+MCQ,Basic Programming,                What is an array commonly used to store?,An ordered collection of values,Only one character,A picture of a screen,A network connection,A,Easy,An array stores multiple values in an indexed order.
+MCQ,Basic Programming,                Which data type is commonly used for true or false values?,String,Boolean,Decimal,Character,B,Easy,A Boolean type represents either true or false.
+MCQ,Basic Programming,                What is a comment in source code for?,Explaining code to readers and documenting intent,Running faster loops,Storing passwords securely,Replacing a compiler,A,Easy,Comments are notes for people and are generally ignored by program execution.
+MCQ,Basic Programming,                What is debugging?,Finding and fixing program errors,Writing only comments,Installing a monitor,Changing a file extension,A,Easy,Debugging is the process of locating and correcting defects in code.
+MCQ,Basic Programming,                What does a program's input represent?,Data the program receives,Only its final printed result,An error message,The program's source file name,A,Easy,Input is information supplied to a program for processing.
+MCQ,Basic Programming,                What is an algorithm?,A step-by-step method for solving a problem,A type of keyboard,A graphics card,A password format,A,Easy,An algorithm is a finite sequence of steps to solve a problem.
+MCQ,Basic Programming,                What is the result of 10 % 3 in languages where % is remainder?,0,1,2,3,B,Medium,Three fits into ten three times with a remainder of one.
+MCQ,Basic Programming,                Which loop is commonly suited to processing each item in a collection?,For-each loop,Comment block,Import statement,Class declaration,A,Easy,A for-each loop visits each element in a collection.
+MCQ,Basic Programming,                What is a syntax error?,Code that violates the language's grammar,An incorrect monitor resolution,A slow internet connection,An empty hard drive,A,Medium,Syntax errors occur when source code does not follow language rules.
+MCQ,Basic Programming,                What does a return statement commonly do in a function?,Sends a result back to its caller,Starts the computer,Repeats the previous line,Renames a variable,A,Easy,Return ends a function call and can provide its result.
+MCQ,Basic Programming,                What is a string?,A sequence of text characters,A whole-number-only value,A loop condition,A file system,A,Easy,A string represents text as a sequence of characters.
+MCQ,Basic Programming,                Why use meaningful variable names?,To make code easier to understand,To make code run without a processor,To avoid all testing,To turn comments into commands,A,Easy,Clear names help readers understand what stored values represent.
+MCQ,Basic Programming,                What is a Boolean expression?,An expression that evaluates to true or false,A list of words only,A drawing command,A number format for fractions,A,Medium,Boolean expressions represent logical true-or-false results.
+MCQ,Basic Programming,                What is the purpose of testing a program?,Checking whether it behaves as expected,Making the source file larger,Replacing all variables,Removing the operating system,A,Easy,Tests compare actual behavior with expected behavior.
+MCQ,Basic Programming,                What is an infinite loop?,A loop that does not reach its stopping condition,A loop that runs exactly once,A function with no name,A comment inside a loop,A,Medium,An infinite loop continues because its exit condition is never reached.
+MCQ,Java,                Which keyword is used to inherit a class in Java?,this,extends,implements,super,B,Easy,A class uses extends to inherit from another class.
+MCQ,Java,                Which collection stores unique elements?,ArrayList,LinkedList,HashSet,Vector,C,Medium,A HashSet stores elements without duplicates.
+MCQ,Java,                What is the entry point of a Java application?,start(),run(),main(),init(),C,Easy,The JVM starts a standard Java application by calling main.
+MCQ,Java,                Which type holds a single true or false value?,boolean,char,String,int,A,Easy,The primitive boolean type stores true or false.
+MCQ,Java,                Which keyword creates a new object in Java?,make,new,class,object,B,Easy,The new operator creates an object instance.
+MCQ,Java,                Which keyword declares a constant-like field that cannot be reassigned?,static,final,private,void,B,Medium,A final variable can be assigned only once.
+MCQ,Java,                Which collection preserves insertion order and allows duplicate elements?,HashSet,ArrayList,TreeSet,Map,B,Medium,ArrayList maintains order and permits duplicates.
+MCQ,Java,                Which access modifier allows access from any package?,private,protected,public,default,C,Easy,A public member can be accessed from other packages.
+MCQ,Java,                What does a Java constructor do?,Initializes a newly created object,Destroys the JVM,Sorts every collection,Imports a package,A,Easy,A constructor initializes an instance when it is created.
+MCQ,Java,                Which keyword refers to the current object?,self,this,current,that,B,Easy,"In Java, this refers to the current object."
+MCQ,Java,                Which type is used for whole numbers within the int range?,boolean,double,int,char[],C,Easy,The int primitive stores 32-bit signed whole numbers.
+MCQ,Java,                Which statement handles an exception that may occur in a try block?,catch,throwable,finally,import,A,Medium,A catch block handles exceptions thrown from its associated try block.
+MCQ,Java,                Which keyword is used to implement an interface?,extends,implements,interface,inherits,B,Easy,A class uses implements to provide an interface's methods.
+MCQ,Java,                Which package contains the basic Java String class?,java.io,java.lang,java.net,java.sql,B,Medium,"String is in java.lang, which is implicitly imported."
+MCQ,Java,                What does the length field of a Java array provide?,Number of elements,Last element value,Array capacity in bytes,Number of dimensions always,A,Easy,An array's length field gives its number of elements.
+MCQ,Java,                Which loop checks its condition before each iteration?,while,do-while only after body,switch,try-catch,A,Medium,A while loop tests its condition before executing each iteration.
+MCQ,Java,                What is the default value of an instance boolean field?,true,false,null,0,B,Medium,Instance boolean fields default to false.
+MCQ,Java,                Which method compares the content of two Java strings?,same(),equals(),compare(),content(),B,Easy,String.equals compares character content.
+MCQ,Java,                Which keyword prevents a method from being overridden in a subclass?,static,final,native,volatile,B,Medium,A final method cannot be overridden by a subclass.
+MCQ,Java,                What does System.out.println do?,Reads a file,Prints text and a line break,Creates an object,Stops the JVM,B,Easy,println writes output followed by a line terminator.

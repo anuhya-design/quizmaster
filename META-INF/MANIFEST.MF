@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Main-Class: quizmaster.QuizMasterApp
+Enable-Native-Access: ALL-UNNAMED
+Class-Path: lib/sqlite-jdbc-3.50.3.0.jar lib/slf4j-api-1.7.36.jar lib/sl
+ f4j-nop-1.7.36.jar
+Created-By: 26.0.2 (Oracle Corporation)
+

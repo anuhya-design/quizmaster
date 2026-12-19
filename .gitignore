@@ -1,0 +1,10 @@
+/out/
+/data/
+/backups/
+/logs/
+
+build/
+dist/
+*.exe
+*.msi
+*.csv.bak
